@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "user-avatar",
+      "description": "User avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1521146764736-56c929d59c83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBmYWNlfGVufDB8fHx8MTc1OTY4MDQzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person face"
+    },
+    {
+      "id": "food-placeholder-1",
+      "description": "Placeholder for a food image",
+      "imageUrl": "https://images.unsplash.com/photo-1612927601601-6638404737ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmb29kJTIwcGxhdGV8ZW58MHx8fHwxNzU5NzIyMjYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "food plate"
+    },
+    {
+      "id": "food-placeholder-2",
+      "description": "Placeholder for a food image",
+      "imageUrl": "https://images.unsplash.com/photo-1623489254660-db5b367881d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzYWxhZCUyMGJvd2x8ZW58MHx8fHwxNzU5NjUxNzMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "salad bowl"
+    },
+    {
+      "id": "food-placeholder-3",
+      "description": "Placeholder for a food image",
+      "imageUrl": "https://images.unsplash.com/photo-1597461684386-fd0b1f39d292?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmcnVpdCUyMHNtb290aGllfGVufDB8fHx8MTc1OTY4OTM3N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fruit smoothie"
+    }
+  ]
+}
